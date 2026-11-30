@@ -1,0 +1,20 @@
+{
+  "id": "heisenberg-square-lattice-spin-half-neel-order",
+  "title": "Ground-state Néel order of the spin-1/2 Heisenberg antiferromagnet on the square lattice",
+  "statement": "Let $L$ be even and $\\Lambda_L = (\\mathbb{Z}/L\\mathbb{Z})^2$ the $L \\times L$ square lattice with periodic boundary conditions. At each site $x$ put a spin-1/2, with operators $S_x = (S^1_x, S^2_x, S^3_x)$ acting on $\\mathbb{C}^2$, $S^a_x = \\sigma^a/2$. The Hamiltonian is $$H_L = \\sum_{\\langle x,y \\rangle} S_x \\cdot S_y,$$ summed over nearest-neighbour pairs of $\\Lambda_L$ (antiferromagnetic coupling $J = 1$). By the Marshall–Lieb–Mattis theorem, $H_L$ has a unique ground state $\\Phi_L$, a total-spin singlet. Define the staggered magnetization $M_L = \\sum_{x \\in \\Lambda_L} (-1)^{x_1 + x_2} S^3_x$ and the order parameter $$m^2 = \\liminf_{L \\to \\infty,\\ L \\text{ even}} \\frac{3}{L^4} \\langle \\Phi_L, M_L^2 \\Phi_L \\rangle .$$ Question: is $m^2 > 0$, i.e. does the ground state have long-range Néel order? An answer is a proof that $m^2 > 0$ (with or without an explicit lower bound), or a proof that $m^2 = 0$.",
+  "why_open": "Long-range order in the ground state of this model was proved by Neves and Perez (1986) and by Kennedy, Lieb and Shastry (1988) for spin $S \\geq 1$ on the square lattice, and by Kennedy, Lieb and Shastry for spin 1/2 on the cubic lattice $\\mathbb{Z}^3$, by reflection positivity and infrared bounds following Dyson, Lieb and Simon (1978). These methods fail for spin 1/2 in two dimensions because the required inequality on the Fourier sum is not satisfied. The case of spin 1/2 on the square lattice is stated as open in Tasaki's monograph (2020, Chapter 4). Large-scale quantum Monte Carlo computations give a staggered magnetization of about 0.307 (Sandvik and Evertz 2010), but no rigorous proof that $m^2 > 0$ is known.",
+  "references": [
+    "https://doi.org/10.1007/BF01106729",
+    "https://doi.org/10.1007/BF01023854",
+    "https://www.sciencedirect.com/science/article/pii/0375960186905701",
+    "https://doi.org/10.1007/978-3-030-41265-4",
+    "https://doi.org/10.1103/PhysRevB.82.024407"
+  ],
+  "fields": [
+    "Mathematical Physics",
+    "Condensed Matter"
+  ],
+  "verify": "review",
+  "verify_note": "A contributor submits a written proof (or proof sketch) in review.md that $m^2 > 0$, or that $m^2 = 0$. No known check can certify the infinite-volume order parameter, so review is the only contract that promises no more than its check establishes.",
+  "proposer": "anthoctz"
+}
